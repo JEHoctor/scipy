@@ -127,6 +127,8 @@ Nonlinear least-squares
    :toctree: generated/
 
    least_squares - Solve a nonlinear least-squares problem with bounds on the variables.
+   isotonic_regression - Least squares problem of isotonic regression via PAVA.
+   centered_isotonic_regression - Shrinkage estimator for least squares problem of isotonic regression via CIR.
 
 Linear least-squares
 --------------------
@@ -136,7 +138,6 @@ Linear least-squares
 
    nnls - Linear least-squares problem with non-negativity constraint.
    lsq_linear - Linear least-squares problem with bound constraints.
-   isotonic_regression - Least squares problem of isotonic regression via PAVA.
 
 Curve fitting
 -------------
@@ -437,6 +438,7 @@ from ._lsap import linear_sum_assignment
 from ._differentialevolution import differential_evolution
 from ._lsq import least_squares, lsq_linear
 from ._isotonic import isotonic_regression
+from ._centered_isotonic import centered_isotonic_regression
 from ._constraints import (NonlinearConstraint,
                            LinearConstraint,
                            Bounds)
